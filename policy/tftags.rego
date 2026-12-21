@@ -9,7 +9,7 @@ import input as tfplan
 opco_abbreviations := ["PU","NU","IL","IM","LI","LL","DB"]
 team_abbreviations := ["ccc","pe","he","se","da","sims","ecom","integ","pro","oda","lx","umc","ebook"]
 dtap_abbreviations := ["dev","acc","tst","stg","prd","shared","nonprd"]
-segment_abbreviations := ["itops","pe","he","se","da","sims","ecom","integ","pro","oda","lx","finops","ilpt"]
+segment_abbreviations := ["itops","pe","he","se","da","sims","ecom","integ","pro","oda","lx","finops","ilpt","map"]
 tag_resource_ignorelist := ["azurerm_app_service_managed_certificate","azurerm_app_service_certificate","azurerm_key_vault_certificate","azurerm_automation_runtime_environment","azurerm_key_vault_secret"]
 
 #########
