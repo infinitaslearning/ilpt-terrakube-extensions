@@ -30,6 +30,7 @@ missingAllTags := [res |
 notalloweddtap := [res |
 		some res in all_resources
 		not res.change.after.tags["DTAP"] in dtap_abbreviations
+		not res.type in tag_resource_ignorelist
 	]
 
 missingdtap := [res |
@@ -54,6 +55,7 @@ missingopco := [res |
 notallowedteam := [res |
 		some res in all_resources
 		not res.change.after.tags["Team"] in team_abbreviations 
+		not res.type in tag_resource_ignorelist
 	]
 
 missingteam := [res |
