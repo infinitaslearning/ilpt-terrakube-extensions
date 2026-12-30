@@ -9,7 +9,7 @@ import input as tfplan
 opco_abbreviations := ["PU","NU","IL","IM","LI","LL","DB"]
 team_abbreviations := ["ccc","pe","he","se","da","sims","ecom","integ","pro","oda","lx","umc","ebook","shared","prof","ateam","code","cx","dx","eex","disco","ri"]
 dtap_abbreviations := ["dev","acc","tst","stg","prd","shared","nonprd","local"]
-segment_abbreviations := ["itops","pe","he","se","da","sims","ecom","integ","pro","oda","lx","finops","ilpt","map","cbo","lp","tc"]
+segment_abbreviations := ["itops","pe","he","se","da","sims","ecom","integ","pro","oda","lx","finops","ilpt","map","cbo","lp","tc","ri"]
 tag_resource_ignorelist := ["azurerm_app_service_managed_certificate","azurerm_app_service_certificate","azurerm_key_vault_certificate","azurerm_automation_runtime_environment","azurerm_key_vault_secret","azurerm_private_endpoint","azurerm_monitor_autoscale_setting","clickhouse_postgres_service"]
 
 #########
